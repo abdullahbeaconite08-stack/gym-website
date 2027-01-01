@@ -1,41 +1,37 @@
-# [Gym Name] website
+# Savyora gym website
 
-A mobile-first, single-page gym website built as a lightweight static HTML/CSS/JavaScript site. The current page is intentionally filled with editable placeholders where the gym has not provided verified business details.
+A mobile-first static website for Savyora, built with HTML, CSS, and JavaScript.
 
-## Preview
+## Pages
 
-Open `index.html` in a browser or enable GitHub Pages for the repository's `main` branch and root folder.
+- `index.html`: landing page with links to all visitor and member destinations
+- `memberships.html`: Cardio, Weights, and Cardio + Weights plans
+- `features.html`: selectable gym features, location, and visit details
+- `classes.html`: filterable sample schedule
+- `trainers.html`: trainer profile placeholders
+- `join.html`: enrollment details and payment-method choices
+- `members.html`: member portal preview
+- `contact.html`: WhatsApp, inquiry form, and FAQs
 
-## Before launch
+Shared design and interactions are in `styles.css` and `site.js`.
 
-Replace all bracketed placeholders in `index.html`, including:
+## Published contact
 
-- Gym name, city/neighborhood, address, phone, email, hours, transit and parking details
-- Plan prices, billing frequency, access hours, facilities, class inclusions, guest privileges, restrictions, and one-time fees
-- Offer dates, eligible plans and locations, eligibility rules, monthly or upfront billing, free-month start, renewal, fees, limits, and required agreement
-- Trainer names, approved photos, specialties, verified credentials, session options, and rates
-- Live class information, availability, booking/cancellation rules, and accessibility details
-- Privacy, terms, membership agreement, cancellation process, and other required policies
+The site displays WhatsApp **0311 9271100** and links to `https://wa.me/923119271100`.
 
-The hero and supporting photos use remote Unsplash image URLs. Replace them with gym-approved photos and descriptive alt text if available.
+## Membership prices
 
-## Connections required
+- Cardio: PKR 5,000 / month
+- Weights: PKR 7,000 / month
+- Cardio + Weights: PKR 10,000 / month
 
-The current forms demonstrate layout and browser-side validation only. They do not submit data or create accounts.
+## Payment setup required
 
-1. Connect a secure payment provider and membership-management provider for enrollment, recurring billing, receipts, and member records. Do not collect or store raw payment-card details in this site.
-2. Connect a scheduling provider for live classes, spaces, reservations, and cancellations.
-3. Add secure authentication before displaying member-specific data or actions.
-4. Connect an email/CRM service to deliver contact and join inquiries, and send signup confirmations with exact offer terms and next steps.
-5. Connect the map and verify accessibility, hours, location, and contact information.
-6. Add an approved analytics provider to the event hooks noted in the page.
+The join page lists EasyPaisa, JazzCash, bank transfer, other mobile wallets, and card/secure provider options. These are not live payment integrations. Before taking payments, Savyora must provide verified merchant accounts and bank instructions and connect a secure payment provider. Never collect or store raw card data in the website. The static form does not submit payments or create memberships.
 
-## Offer and rewards configuration
+Also connect the membership-management provider, class scheduling service, and inquiry/email delivery. Add secure authentication before showing member-specific data or enabling reservations.
 
-Keep a single source of truth for offer terms across the offer banner, plan card, enrollment review, confirmation, and FAQ. Confirm what happens after the free month and disclose recurring amount, frequency, next charge date, fees, eligibility, and cancellation terms before payment. Obtain an affirmative recurring billing choice where applicable.
+## Owner setup before launch
 
-Set the Stronger Together Rewards point values, milestone rules, redemption values, limits, expiration, fraud controls, and opt-in/nudge preferences before enabling member rewards.
+Replace bracketed placeholders with confirmed Savyora details: city and address, hours, contact, approved photos, equipment and amenities, class schedule, instructor names, trainer credentials, plan inclusions, offer eligibility and dates, fees, renewals, policies, privacy, membership agreement, accessibility, and cancellation instructions. Confirm the five-month offer terms before displaying them as final.
 
-## Editing
-
-All content and styles are in `index.html`. The page uses vanilla HTML, CSS, and JavaScript with no build step or third-party runtime dependency. Font and photo assets currently load from external providers.
